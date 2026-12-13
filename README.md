@@ -11,10 +11,10 @@ Calculate prayer times locally with 24 methods, including Moonsighting.com. See 
 ### Go
 
 ```sh
-go get github.com/dwekat/praytime/packages/go@latest
+go get github.com/dwekat/praytime/packages/go@v0.1.0
 ```
 
-Until a Go-specific tag exists, `@latest` resolves to a pseudo-version. See the [Go guide](packages/go/).
+See the [Go guide](packages/go/) for usage and options.
 
 ### Rust
 
