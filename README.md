@@ -26,14 +26,13 @@ See the [Rust guide](packages/rust/) and [crates.io package](https://crates.io/c
 
 ### .NET
 
-The library targets .NET 11. From an existing project, clone the repository as a sibling directory and add a project reference. See the [.NET guide](packages/dotnet/).
+The library targets .NET 11.
 
 ```sh
-git clone https://github.com/dwekat/praytime.git ../praytime-source
-dotnet reference add ../praytime-source/packages/dotnet/Praytime/Praytime.csproj
+dotnet package add Dwekat.Praytime --version 0.1.0
 ```
 
-The .NET library is available from source and is not published to NuGet.
+See the [.NET guide](packages/dotnet/) and [NuGet package](https://www.nuget.org/packages/Dwekat.Praytime/0.1.0).
 
 ## Hosted API
 
