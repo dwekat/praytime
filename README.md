@@ -2,6 +2,8 @@
 
 Calculate Islamic prayer times in your application or use the hosted API. Visit [praytime.io](https://praytime.io) for prayer times and developer resources.
 
+[<img src="https://praytime.io/brand/buy-me-a-coffee.png" alt="Buy me a coffee" width="160">](https://buymeacoffee.com/dwekat)
+
 ## Libraries
 
 The libraries calculate prayer times locally using 24 methods, including Moonsighting.com. Each guide covers usage and options.
@@ -34,7 +36,3 @@ This repository also contains the [legacy Hono server](apps/api/). The hosted AP
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
-
-## Support
-
-[<img src="https://praytime.io/brand/buy-me-a-coffee.png" alt="Buy me a coffee" width="160">](https://buymeacoffee.com/dwekat)
