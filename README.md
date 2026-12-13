@@ -6,12 +6,34 @@ Calculate Islamic prayer times in your application or use the hosted API. Visit 
 
 ## Libraries
 
-The libraries calculate prayer times locally using 24 methods, including Moonsighting.com. Each guide covers usage and options.
+Calculate prayer times locally with 24 methods, including Moonsighting.com. See the [TypeScript and JavaScript guide](packages/praytime/) for usage.
 
-- [TypeScript and JavaScript](packages/praytime/)
-- [Go](packages/go/)
-- [Rust](packages/rust/)
-- [.NET](packages/dotnet/)
+### Go
+
+```sh
+go get github.com/dwekat/praytime/packages/go@latest
+```
+
+Until a Go-specific tag exists, `@latest` resolves to a pseudo-version. See the [Go guide](packages/go/).
+
+### Rust
+
+Add the Git dependency to your project. See the [Rust guide](packages/rust/).
+
+```sh
+cargo add praytime --git https://github.com/dwekat/praytime
+```
+
+### .NET
+
+The library targets .NET 11. From an existing project, clone the repository as a sibling directory and add a project reference. See the [.NET guide](packages/dotnet/).
+
+```sh
+git clone https://github.com/dwekat/praytime.git ../praytime-source
+dotnet reference add ../praytime-source/packages/dotnet/Praytime/Praytime.csproj
+```
+
+The Rust and .NET libraries are available from source and are not published to crates.io or NuGet.
 
 ## Hosted API
 
