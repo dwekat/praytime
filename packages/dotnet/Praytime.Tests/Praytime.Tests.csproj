@@ -1,0 +1,11 @@
+<Project Sdk="MSTest.Sdk/4.5.3">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TestingExtensionsProfile>None</TestingExtensionsProfile>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Praytime/Praytime.csproj" />
+    <None Include="../../go/testdata/typescript.jsonl" Link="typescript.jsonl" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

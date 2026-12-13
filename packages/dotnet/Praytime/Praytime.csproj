@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageId>Dwekat.Praytime</PackageId>
+    <Version>0.1.0</Version>
+    <Description>Offline Islamic prayer time calculation with 24 methods and IANA time zones.</Description>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+    <PackageProjectUrl>https://praytime.io</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/dwekat/praytime</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>prayer-times;islamic;astronomy;timezone;offline</PackageTags>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
