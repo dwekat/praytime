@@ -18,11 +18,11 @@ See the [Go guide](packages/go/) for usage and options.
 
 ### Rust
 
-Add the Git dependency to your project. See the [Rust guide](packages/rust/).
-
 ```sh
-cargo add praytime --git https://github.com/dwekat/praytime
+cargo add praytime@0.1.0
 ```
+
+See the [Rust guide](packages/rust/) and [crates.io package](https://crates.io/crates/praytime). Minimal Linux environments need system time-zone data (`tzdata`).
 
 ### .NET
 
@@ -33,7 +33,7 @@ git clone https://github.com/dwekat/praytime.git ../praytime-source
 dotnet reference add ../praytime-source/packages/dotnet/Praytime/Praytime.csproj
 ```
 
-The Rust and .NET libraries are available from source and are not published to crates.io or NuGet.
+The .NET library is available from source and is not published to NuGet.
 
 ## Hosted API
 
