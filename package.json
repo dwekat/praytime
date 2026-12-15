@@ -13,7 +13,7 @@
     "lint": "oxlint --deny-warnings packages apps",
     "changeset": "changeset",
     "version": "changeset version",
-    "typecheck": "tsc --noEmit --project packages/praytime/tsconfig.json && tsc --noEmit --project apps/api/tsconfig.json"
+    "typecheck": "tsc --noEmit --project packages/praytime/tsconfig.json && tsc --noEmit --project apps/api/tsconfig.json && tsc --noEmit --project packages/client/tsconfig.json"
   },
   "devDependencies": {
     "@changesets/cli": "^3.0.3",

@@ -1,0 +1,25 @@
+[package]
+name = "praytime-client"
+version = "0.1.0"
+edition = "2024"
+description = "Async server-side Rust client for the hosted PrayTime API"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/dwekat/praytime"
+homepage = "https://praytime.io"
+readme = "README.md"
+include = ["/src", "/README.md", "/LICENSE", "/Cargo.toml"]
+
+[dependencies]
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "query"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
+
+[dev-dependencies]
+tokio = { version = "1.54.2", features = ["macros", "rt", "io-util", "net", "time"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "deny"

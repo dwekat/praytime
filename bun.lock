@@ -24,6 +24,10 @@
         "testcontainers": "^12.2.0",
       },
     },
+    "packages/client": {
+      "name": "@praytime/client",
+      "version": "0.1.0",
+    },
     "packages/praytime": {
       "name": "@praytime/core",
       "version": "1.0.3",
@@ -204,6 +208,8 @@
     "@pkgjs/parseargs": ["@pkgjs/parseargs@0.11.0", "", {}, "sha512-+1VkjdD0QBLPodGrJUeqarH8VAIvQODIbwh9XpP5Syisf7YoQgsJKPNFoqqLQlu+VQ/tVSshMR6loPMn8U+dPg=="],
 
     "@pnpm/deps.graph-sequencer": ["@pnpm/deps.graph-sequencer@1100.0.1", "", {}, "sha512-pOr5+q1fLYKwFN3LAJuGZEnfXDcQ73zqgDHMtGy+K+uIoUqyY+6MeDCWFwfu+4EFuq76I5EPFofoNAI+Bmmq4A=="],
+
+    "@praytime/client": ["@praytime/client@workspace:packages/client"],
 
     "@praytime/core": ["@praytime/core@workspace:packages/praytime"],
 

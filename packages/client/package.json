@@ -1,0 +1,29 @@
+{
+  "name": "@praytime/client",
+  "version": "0.1.0",
+  "description": "Server-side JavaScript and TypeScript client for the PrayTime API",
+  "license": "GPL-3.0-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dwekat/praytime.git",
+    "directory": "packages/client"
+  },
+  "homepage": "https://praytime.io",
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "browser": null,
+      "node": "./dist/index.js"
+    }
+  },
+  "engines": { "node": ">=22" },
+  "files": ["dist"],
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc && node --test tests/*.test.mjs"
+  }
+}

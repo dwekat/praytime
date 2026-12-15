@@ -45,6 +45,8 @@ curl 'https://api.praytime.io/v1/times?latitude=51.5085&longitude=-0.1255&date=2
 
 Keep your API key on your server and out of client code and source control. See the [developer documentation](https://praytime.io/developers), [API guide](https://praytime.io/developers/api), and [OpenAPI schema](https://api.praytime.io/openapi.json).
 
+Hosted API SDKs are available for [JavaScript and TypeScript](packages/client/), [Go](sdk/go/), [Rust](sdk/rust/), and [.NET](sdk/dotnet/). These clients call the hosted API. The libraries above calculate offline.
+
 This repository also contains the [legacy Hono server](apps/api/). The hosted API runs on PocketBase.
 
 ## Attribution

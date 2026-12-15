@@ -8,3 +8,4 @@ tests
 .env*
 .changeset
 docker-compose.yml
+sdk
