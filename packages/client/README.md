@@ -2,10 +2,10 @@
 
 This SDK calls the hosted Praytime API. For offline calculations, see [@praytime/core](https://github.com/dwekat/praytime/tree/main/packages/praytime).
 
-Install version 0.1.0
+Install version 0.1.1
 
 ```sh
-npm install @praytime/client@0.1.0
+npm install @praytime/client@0.1.1
 ```
 
 Use your API key only on a trusted server. Set `PRAYTIME_API_KEY` in the server environment and keep it out of source control and browser code.
